@@ -9,9 +9,6 @@ import CoreML
 import Vision
 import UIKit
 
-import UIKit
-import Vision
-
 class DentalPredictor {
     private let model: VNCoreMLModel
 
